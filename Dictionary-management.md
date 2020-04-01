@@ -45,6 +45,45 @@ Available keys in entry definition. Keys in *italics* mark fields which are part
 * *forms* - word words which will vary per part of speech, see the next section for `forms` specification.
 * *attributes* - additional attributes for the entry, it will vary per language and part of speech, see description bellow. *This key is optional and can be omitted where not required*.
 
+### Forms
+
+In the form one has to provide a list of all the grammatical forms of a given word. Providing all forms is required only in cases where form construction is irregular. Thus for `box` it is not necessary to provide plural form `boxes` because it is constructed following standard plural word construction rules in English. Though for `knife` you'd need to specify `knives`. Table bellow lists forms per language, per part of speech.
+
+| Language | Noun | Adjective | Verb |
+|----------|------|--------|------|
+| English  | 1. knife,knives <br> 2. knife,knives,knife,knives | 1. fat,fatter <br> 2. good,better,best,well | 1. stop,stopped <br> 2. drink,drank,drunk <br> 3. go,goes,went,gone,going |
+| Spanish | 1. baston,bastones | 1. español,española <br> 2. solo,sola,solos,solas,solamente <br> 3. gran,grande,gran,grande,grandes,grandes,solamente | 1. mostrar,muestro |
+
+### Attributes 
+
+This optional section allows to specify *animacy*, *gender* and *case* of the word where this additional information is needed. For example in Russian language
+
+```
+ #:acc-text.nlg.dictionary.item{:key        "require"
+                                :category   "V"
+                                :language   "Rus"
+                                :forms      ["требует"]
+                                :attributes {"Aspect" "Imperfective"
+                                             "Case"   "instructive"} }
+```
+
+```
+ #:acc-text.nlg.dictionary.item{:key        "electricity"
+                                :category   "N"
+                                :language   "Rus"
+                                :forms      ["электричество"]
+                                :attributes {"Gender"  "Masc"
+                                             "Animacy" "Inanimate"}}
+
+```
+
+
+
+
+
+
+
+
 
                                 
                                 
