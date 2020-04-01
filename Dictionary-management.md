@@ -56,7 +56,7 @@ In the form one has to provide a list of all the grammatical forms of a given wo
 
 ### Attributes 
 
-This optional section allows to specify *animacy*, *gender* and *case* of the word where this additional information is needed. For example in Russian language
+This optional section allows to specify *animacy*, *gender* and *case* of the word where this additional information is needed. For example in Russian language:
 
 ```
  #:acc-text.nlg.dictionary.item{:key        "require"
