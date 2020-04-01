@@ -1,3 +1,0 @@
-- [Parsing and Generation forthe Abstract Meaning Representation](https://jflanigan.github.io/flanigan-thesis.pdf)
-- [Curate and Generate: A Corpus and Method for Joint Control of Semantics and Style in Neural NLG](https://arxiv.org/pdf/1906.01334.pdf)
-- [Natural Language Generation: Recently Learned Lessons, Directions for Semantic Representation-based Approaches, and the case of Brazilian Portuguese Language](https://www.aclweb.org/anthology/P19-2011.pdf)
