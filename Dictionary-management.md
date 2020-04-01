@@ -8,7 +8,7 @@ Example dictionary entry for nouns:
  #:acc-text.nlg.dictionary.item{:key      "box"
                                 :category "N"
                                 :language "Eng"
-                                :forms    ["box" "boxes"]}
+                                :forms    ["box"]}
 ```
 
 Example entry for verbs:
@@ -17,7 +17,7 @@ Example entry for verbs:
  #:acc-text.nlg.dictionary.item{:key      "drink"
                                 :category "V"
                                 :language "Eng"
-                                :forms    ["drink" "drank" "drunk"]}
+                                :forms    ["drink"]}
 ```
 
 ## Dictionary file usage
