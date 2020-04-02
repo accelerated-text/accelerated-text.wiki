@@ -20,7 +20,7 @@ Example entry for verbs:
                                 :forms    ["drink"]}
 ```
 
-## Dictionary file usage
+## Dictionary file use
 
 In order to make dictionaries available in Accelerated Text EDN files have to be copied to [Accelerated Text root]/api/resources/dictionary` directory. Dictionary entries can be organised in multiple files. We recommend grouping them by language. For example `eng.edn` for English words, `ger.edn` for German. 
 
@@ -47,7 +47,9 @@ Available keys in entry definition. Keys in *italics* mark fields which are part
 
 ### Forms
 
-In the form one has to provide a list of all the grammatical forms of a given word. Providing all forms is required only in cases where form construction is irregular. Thus for `box` it is not necessary to provide plural form `boxes` because it is constructed following standard plural word construction rules in English. Though for `knife` you'd need to specify `knives`. Table bellow lists forms per language, per part of speech.
+In the form one has to provide a list of all the grammatical forms of a given word. Providing all forms is required only in cases where form construction is irregular. Thus for `box` it is not necessary to provide plural form `boxes` because it is constructed following standard plural word construction rules in English. Though for `knife` you'd need to specify `knives`. 
+
+Table bellow lists forms per language, per part of speech. Numbered entries show possible variants. Note that there is always a variant `0.` where you can only provide base form of the word, and if deriving forms from it is done with regular grammar rules, then will be expanded autocratically.
 
 | Language | Noun | Adjective | Verb |
 |----------|------|--------|------|
