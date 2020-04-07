@@ -40,6 +40,6 @@ Accelerated Text supports relations listed bellow.
 
 | **Name** | **Subtype** | **Polarity** | Text            |
 | :--------: | :-----------: | :------------: | --------------- |
-| Red | colour || Red is a colour |
+| Red | color || Red is a color |
 |A screwdriver|tool||A screwdriver is a kind of tool|
 |Alimentum|family-friendly|-|Alimentum is not a family friendly place|
