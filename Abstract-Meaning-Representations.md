@@ -23,5 +23,23 @@ While in Accelerated Text we'd allow such specification.
 
 # ConceptNet
 
-Accelerated Text in its core implementation provides ConceptNet based AMRs.
+Accelerated Text in its core implementation provides [ConceptNet relations](https://github.com/commonsense/conceptnet5/wiki/Relations) based AMRs.
 
+Accelerated Text supports relations listed bellow. 
+
+## IsA
+
+> A is a subtype or a specific instance of B; every A is a B. This can include specific instances; the distinction between subtypes and instances is often blurry in language. This is the hyponym relation in WordNet.
+
+### Roles
+* **Name** - name of the main object or concept for which this relation is applied.
+* **Subtype** - the subtype of the object provided in the _name_ role.
+* (**Polarity**) - negative or positive statement about _IsA_ relation.
+
+### Examples
+
+| **Name** | **Subtype** | **Polarity** | Text            |
+| :--------: | :-----------: | :------------: | --------------- |
+| Red | colour || Red is a colour |
+|A screwdriver|tool||A screwdriver is a kind of tool|
+|Alimentum|family-friendly|-|Alimentum is not a family friendly place|
