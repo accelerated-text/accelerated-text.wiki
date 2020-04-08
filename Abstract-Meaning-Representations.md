@@ -82,3 +82,19 @@ This covers only part meronym. Consider expanding it to different types of meron
 | :--------: | :-----------: | :------------: | --------------- |
 | tire | car || Tire is part of a car |
 | driver | car | no | Driver is not a part of a car |
+
+## MadeOf
+
+> A is made of B.
+
+### Roles
+* **Name** - name of the main object or concept for which this relation is applied.
+* **Material** - material out of which the object provided in the _name_ role is made of.
+* (**Polarity**) - negative or positive statement about _MadeOf_ relation.
+
+### Examples
+
+| **Name** | **Whole** | **Polarity** | Text            |
+| :--------: | :-----------: | :------------: | --------------- |
+| tire | rubber || Tire is made of rubber |
+| object | void | no | Object is not made of void |
