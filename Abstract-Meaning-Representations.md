@@ -41,5 +41,22 @@ Accelerated Text supports relations listed bellow.
 | **Name** | **Subtype** | **Polarity** | Text            |
 | :--------: | :-----------: | :------------: | --------------- |
 | Red | color || Red is a color |
-|A screwdriver|tool||A screwdriver is a kind of tool|
-|Alimentum|family-friendly|-|Alimentum is not a family friendly place|
+| screwdriver | tool || A screwdriver is a kind of tool|
+| Alimentum | family-friendly | - | Alimentum is not a family friendly place|
+
+## HasA
+
+> B belongs to A, either as an inherent part or due to a social construct of possession. HasA is often the reverse of PartOf.
+
+### Roles
+* **Name** - name of the main object or concept for which this relation is applied.
+* **Part** - the part of the object provided in the _name_ role.
+* (**Polarity**) - negative or positive statement about _HasA_ relation.
+
+### Examples
+
+| **Name** | **Part** | **Polarity** | Text            |
+| :--------: | :-----------: | :------------: | --------------- |
+| bird | wing || A bird has a wing |
+| person | name || A person has a name |
+| Alimentum | bathroom | - | Alimentum does not have a bathroom |
