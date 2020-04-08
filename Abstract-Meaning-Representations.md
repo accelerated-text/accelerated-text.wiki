@@ -42,7 +42,7 @@ Accelerated Text supports relations listed bellow.
 | :--------: | :-----------: | :------------: | --------------- |
 | Red | color || Red is a color |
 | screwdriver | tool || A screwdriver is a kind of tool|
-| Alimentum | family-friendly | - | Alimentum is not a family friendly place|
+| Alimentum | family-friendly | no | Alimentum is not a family friendly place|
 
 ## HasA
 
@@ -59,4 +59,26 @@ Accelerated Text supports relations listed bellow.
 | :--------: | :-----------: | :------------: | --------------- |
 | bird | wing || A bird has a wing |
 | person | name || A person has a name |
-| Alimentum | bathroom | - | Alimentum does not have a bathroom |
+| Alimentum | bathroom | no | Alimentum does not have a bathroom |
+
+
+## PartOf
+
+> A is a part of B. This is the part meronym relation in WordNet.
+
+### Roles
+* **Name** - name of the main object or concept for which this relation is applied.
+* **Whole** - a whole to which the object provided in the _name_ role belongs.
+* (**Polarity**) - negative or positive statement about _PartOf_ relation.
+
+This covers only part meronym. Consider expanding it to different types of meronyms:
+
+* Part meronym: a 'tire' is part of a 'car'
+* Member meronym: a 'car' is a member of a 'traffic jam'
+
+### Examples
+
+| **Name** | **Whole** | **Polarity** | Text            |
+| :--------: | :-----------: | :------------: | --------------- |
+| tire | car || Tire is part of a car |
+| driver | car | no | Driver is not a part of a car |
