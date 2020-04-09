@@ -75,3 +75,19 @@ This covers only part meronym. Consider expanding it to different types of meron
 | :--------: | :-----------: | :------------: | --------------- |
 | tire | rubber || Tire is made of rubber |
 | object | void | no | Object is not made of void |
+
+## CapableOf
+
+> Something that A can typically do is B.
+
+### Roles
+* **Name** - name of the main object or concept for which this relation is applied.
+* **Capability** - something that the object provided in the _name_ role is capable of.
+* (**Polarity**) - negative or positive statement about _CapableOf_ relation.
+
+### Examples
+
+| **Name** | **capability** | **Polarity** | Text            |
+| :--------: | :-----------: | :------------: | --------------- |
+| knife | rubber || Knife can spread butter |
+| restaurant | Italian food || Restaurant can serve Italian food |
