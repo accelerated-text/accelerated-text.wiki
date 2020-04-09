@@ -84,10 +84,12 @@ This covers only part meronym. Consider expanding it to different types of meron
 * **Name** - name of the main object or concept for which this relation is applied.
 * **Capability** - something that the object provided in the _name_ role is capable of.
 * (**Polarity**) - negative or positive statement about _CapableOf_ relation.
+* (**Modality**) - specify the modality of the capability. Currently supported modalities: can, must.
 
 ### Examples
 
-| **Name** | **capability** | **Polarity** | Text            |
-| :--------: | :-----------: | :------------: | --------------- |
-| knife | rubber || Knife can spread butter |
-| restaurant | Italian food || Restaurant can serve Italian food |
+| **Name** | **Action** | **Object** | **Polarity** | **Modality** | **Text**   |
+| :------: | :--------: | :--------: | :----------: | ------------ | ---------- |
+| knife | spread | butter | | | Knife spreads butter |
+| knife | spread | butter | can | | Knife can spread butter |
+| knife | spread | butter | can | no | Knife can not spread butter |
