@@ -88,7 +88,7 @@ This covers only part meronym. Consider expanding it to different types of meron
 
 ### Examples
 
-| **Name** | **Action** | **Object** | **Polarity** | **Modality** | **Text**   |
+| **Name** | **Action** | **Object** | **Modality** | **Polarity** | **Text**   |
 | :------: | :--------: | :--------: | :----------: | ------------ | ---------- |
 | knife | spread | butter | | | Knife spreads butter |
 | knife | spread | butter | can | | Knife can spread butter |
