@@ -124,3 +124,20 @@ This covers only part meronym. Consider expanding it to different types of meron
 | fire exit | elevator | | A fire exit is near an elevator |
 | Nida | Klaipėda | | Nida is near Klaipėda |
 | Earth | black hole | negative | Earth is not near a black hole |
+
+# HasProperty
+
+> A has B as a property; A can be described as B.
+
+## Roles
+* **Name** - name of the main object or concept for which this relation is applied.
+* **Property** - describing property of the object provided in the _name_ role.
+* (**Polarity**) - negative or positive statement about _HasProperty_ relation.
+
+## Examples
+
+| **Name** | **Propert** | **Modality** | **Polarity** | **Text**   |
+| :------: | :--------: | :--------: | :----------: | ------------ |
+| apple | red | | | Apple is red |
+| apple | red | can | | Apple can be red |
+| Earth | flat | | negative | Earth is not flat |
