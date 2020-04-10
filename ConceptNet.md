@@ -106,4 +106,21 @@ This covers only part meronym. Consider expanding it to different types of meron
 | :------: | :--------: | :--------: | :----------: |
 | butter | fridge | | Butter is in the fridge |
 | Nida | Neringa | | Nida is in Neringa |
-| Kid | school | negative | Kid is not in the school |
+| kid | school | negative | Kid is not in the school |
+
+# LocatedNear
+
+> A and B are typically found near each other. Symmetric.
+
+## Roles
+* **Name** - name of the main object or concept for which this relation is applied.
+* **Object** - the other object near which the object provided in the _name_ role is located.
+* (**Polarity**) - negative or positive statement about _AtLocation_ relation.
+
+## Examples
+
+| **Name** | **Object** | **Polarity** | **Text**   |
+| :------: | :--------: | :--------: | :----------: |
+| fire exit | elevator | | A fire exit is near an elevator |
+| Nida | Klaipėda | | Nida is near Klaipėda |
+| Earth | black hole | negative | Earth is not near a black hole |
